@@ -1,1 +1,1 @@
-# Labitoria.JD.Winforms.UserManager
+# Razon.Jed.Winforms.UserManager
